@@ -1,2 +1,3 @@
 # hello-world
-This repository is for pacticing the GItHub Flow. 
+This repository is for practicing the GItHub Flow. 
+Learning how to use it.
